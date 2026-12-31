@@ -806,6 +806,66 @@
    "limit": "Every image looked at by Gemini and again by Claude on sheets of eight; heavy water damage and poor contrast, so a short passage in the damaged areas could be missed.",
    "note": "Colecção de São Vicente liv. 24, register of royal grants 1681-1684 (water-damaged microfilm); clear.",
    "source": "research/sweep_2026-12-29_antt_csv5/README.md"
+  },
+  {
+   "institution": "Arquivo Nacional Torre do Tombo",
+   "date": "2026-12-30",
+   "by": "William L. L. Williams V with Gemini (checked by Claude Opus 5.5)",
+   "method": "AI page check",
+   "extent": "all",
+   "status": "red",
+   "source": "research/sweep_2026-12-29_antt_csv5/README.md",
+   "shelfmark": "PT/TT/CSV/9",
+   "views": 466,
+   "seen": 466,
+   "link": "https://digitarq.arquivos.pt/documentDetails/48dc7344311d4a169f678689f79ad209",
+   "limit": "Every image looked at by Gemini on contact sheets; Claude re-checked 31 images spread through the volume. A short cipher word inside a dense page could be missed.",
+   "note": "Colecção de São Vicente liv. 9, letters of João III and Queen Catarina, 1550s, and 1556 circulars to the bishops; image 121 is a sum of figures, not cipher; clear."
+  },
+  {
+   "institution": "Arquivo Nacional Torre do Tombo",
+   "date": "2026-12-30",
+   "by": "William L. L. Williams V with Gemini (checked by Claude Opus 5.5)",
+   "method": "AI page check",
+   "extent": "all",
+   "status": "red",
+   "source": "research/sweep_2026-12-29_antt_csv5/README.md",
+   "shelfmark": "PT/TT/CSV/11",
+   "views": 126,
+   "seen": 126,
+   "link": "https://digitarq.arquivos.pt/documentDetails/dde80818425c4a8d865ace6e8303a2a6",
+   "limit": "Every image looked at by Gemini on contact sheets; Claude re-checked 18 images spread through the volume. A short cipher word inside a dense page could be missed.",
+   "note": "Colecção de São Vicente liv. 11, Notícia do governo de D. Henrique de Meneses na Índia, India inventories and lembranças 1520s-1530s; clear."
+  },
+  {
+   "institution": "Arquivo Nacional Torre do Tombo",
+   "date": "2026-12-30",
+   "by": "William L. L. Williams V with Gemini (checked by Claude Opus 5.5)",
+   "method": "AI page check",
+   "extent": "all",
+   "status": "red",
+   "source": "research/sweep_2026-12-29_antt_csv5/README.md",
+   "shelfmark": "PT/TT/CSV/20",
+   "views": 306,
+   "seen": 306,
+   "link": "https://digitarq.arquivos.pt/documentDetails/821a9808e7f141e2aa473ef75c18e796",
+   "limit": "Every image looked at by Gemini on contact sheets; Claude re-checked 24 images spread through the volume. A short cipher word inside a dense page could be missed.",
+   "note": "Colecção de São Vicente liv. 20, court ceremonial, the 1661 Braganza marriage treaty, royal funerals 1649-1690; clear."
+  },
+  {
+   "institution": "Arquivo Nacional Torre do Tombo",
+   "date": "2026-12-30",
+   "by": "William L. L. Williams V with Gemini (checked by Claude Opus 5.5)",
+   "method": "AI page check",
+   "extent": "all",
+   "status": "red",
+   "source": "research/sweep_2026-12-29_antt_csv5/README.md",
+   "shelfmark": "PT/TT/CSV/21",
+   "views": 85,
+   "seen": 85,
+   "link": "https://digitarq.arquivos.pt/documentDetails/9a406bdd8c77434cb11aa52e2b05bdb3",
+   "limit": "Every image looked at by Gemini on contact sheets; Claude re-checked 15 images spread through the volume. A short cipher word inside a dense page could be missed.",
+   "note": "Colecção de São Vicente liv. 21, Relação da Aclamação of João IV, 1640-1656, with his will; clear."
   }
- ]
+]
 }
