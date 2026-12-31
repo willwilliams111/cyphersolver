@@ -1,6 +1,6 @@
-# Torre do Tombo, Colecção de São Vicente: thirteen volumes (liv. 3, 5, 8, 10, 12, 13, 15, 17, 18, 19, 22, 23, 24), 2026-12-29
+# Torre do Tombo, Colecção de São Vicente: seventeen volumes (liv. 3, 5, 8, 9, 10, 11, 12, 13, 15, 17, 18, 19, 20, 21, 22, 23, 24), 2026-12-29
 
-Run by William L. L. Williams V (willwilliams111) with Claude Opus 5.5 (Anthropic) and Gemini, 29-30 Dec 2026. Thirteen volumes, paged in full (liv. 12, 13, 15, 17, 18, 19, 22, 23 and 24 by Gemini).
+Run by William L. L. Williams V (willwilliams111) with Claude Opus 5.5 (Anthropic) and Gemini, 29-31 Dec 2026. Seventeen volumes, paged in full (liv. 9, 11, 12, 13, 15, 17, 18, 19, 20, 21, 22, 23 and 24 by Gemini).
 It follows `research/sweep_2026-12-11_antt_csv1/` (liv. 1), which found that the collection's summaries never say whether
 a letter is in cipher, so its ciphers can only be found by paging. **No cipher seen on any of the 1,081 images of liv. 5, the 700 of liv. 3, the 913 of liv. 10, the 473 of liv. 8 or the 301 of liv. 13**;
 `candidates.json` is `[]`.
@@ -135,6 +135,20 @@ and found Gemini's descriptions right. No cipher seen.
 | [CSV/18](https://digitarq.arquivos.pt/documentDetails/9dca6f40d98349c2899a5c00aed93490) | 1,376 | Philip III's signed letters to the viceroys of Portugal, January-June 1617, with dispatch lists |
 | [CSV/24](https://digitarq.arquivos.pt/documentDetails/b9b6e4217b3f4a9fa88c2b8a9356c537) | 70 | Water-damaged microfilm of a register of royal grants and appointments, 1681-1684; most openings are filmed twice |
 
+## Liv. 9, 11, 20 and 21 (paged by Gemini, checked by Claude on 31 Dec)
+
+Gemini paged these on 30 Dec the same way (contact sheets, 1 request at a time, 3 s apart, no 403, 429 or 503). On 31 Dec
+Claude re-read each scan list (466, 126, 306 and 85 images, the same counts Gemini gave), looked at 31, 18, 24 and 15
+images spread through each, and found Gemini's descriptions right. No cipher seen. Liv. 9 image 121 has columns of
+figures in a margin: an addition of sums (totals ruled off below), not cipher.
+
+| Volume | Images | Holds |
+|---|---|---|
+| [CSV/9](https://digitarq.arquivos.pt/documentDetails/48dc7344311d4a169f678689f79ad209) | 466 | Letters of João III and Queen Catarina, 1550s (Rome, Castile, Congo, Brazil, India), July 1556 circulars to the bishops, a copy of the *Regimento dos Vedores da Fazenda*; many blank interleaves |
+| [CSV/11](https://digitarq.arquivos.pt/documentDetails/dde80818425c4a8d865ace6e8303a2a6) | 126 | *Notícia do governo de D. Henrique de Meneses na Índia*: India inventories and *lembranças* (1520s-1530s) and a chronicle of Meneses' government, 1524-1526 |
+| [CSV/20](https://digitarq.arquivos.pt/documentDetails/821a9808e7f141e2aa473ef75c18e796) | 306 | Court ceremonial, the 1661 marriage treaty of Catarina of Braganza, royal funerals 1649-1690 |
+| [CSV/21](https://digitarq.arquivos.pt/documentDetails/9a406bdd8c77434cb11aa52e2b05bdb3) | 85 | *Relação da Aclamação* of João IV (1640-1656), his will and codicil |
+
 ## Limits
 
 - Sheets at about 900 px a page: a few cipher words inside a dense cursive page could be missed; whole cipher passages,
@@ -144,6 +158,6 @@ and found Gemini's descriptions right. No cipher seen.
 
 ## What is left
 
-- Colecção de São Vicente liv. 2, 4 and 6-26: liv. 7, 8, 9, 10, 12, 13, 15, 17-24 have images on DigitArq (liv. 2,
-  4, 6, 14, 16, 25, 26 do not). Liv. 3, 5, 8, 10, 12, 13, 15, 17, 18, 19, 22, 23 and 24 are now done.
+- Colecção de São Vicente liv. 2, 4 and 6-26: liv. 7-13, 15, 17-24 have images on DigitArq (liv. 2,
+  4, 6, 14, 16, 25, 26 do not). Liv. 3, 5, 8, 9, 10, 11, 12, 13, 15, 17, 18, 19, 20, 21, 22, 23 and 24 are now done; liv. 7 is left.
 - Manuel de Melo's own reports from the Emperor's court, 1555-1556 (Corpo Cronológico or Gavetas).
