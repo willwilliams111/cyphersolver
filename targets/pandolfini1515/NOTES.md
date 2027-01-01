@@ -228,3 +228,28 @@ word signs, numbers between points). Points where it bears on the gaps above:
   `l#` = H, `Lam^o` = V^0); no concordance table has been made yet.
 - A token-by-token comparison of this transcription with `transcription_666.txt` has not been done.
 - At integration (30 Nov 2026, review of PR #986): the key reproduces `decryption/all.txt` on 117 of 117 rows (1984 cipher tokens, 127 labels, all used); the reading has 785 cipher words, 770 as decrypted, 2 with a letter supplied, .15. and .22. open. Nine words differing from the decryption were bracketed in `edited/edits.txt` (Biagrasa, de, poi twice, piu three times, pero, fra il Re). `snapshots/key.png` holds crops of the ASF images and is not in the repository; the two font-only snapshots stay. No sign was compared on the ASF images at integration.
+
+## 31 Dec 2026: retry with key v7 of pandolfini1514 (the "extended key" gap)
+
+Key v7 (`../pandolfini1514/key_v7.json`, Attila Kormos's value table of 20 Dec 2026, built from MAP LXXII, not from this
+letter) was laid over doc. 666 by `scripts/retry_v7.py`. The script aligns each line of `transcription_666.txt` with the
+letters of `reading_666.md` (the alignment of `../pandolfini1514/kormos_2026-12-20/spell.py`) and counts the reading words
+whose signs all fit. This is a fit count, not the verbatim count of the reading (592 of 771); the two use different rules.
+
+| values | words that fit (of 757) |
+|---|---|
+| `key.tsv` (v6 + Φ) | 532 |
+| v7 alone | 521 |
+| v6 and v7 together | 546 |
+
+- **v7 gains 14 words here**, from three values: 2 = b as well as c (Bufaloro ×2, bon, Gheldria, Francia), T = sempre
+  (v09 "tener a loro sempre a soldo suo", the conjecture [?sempre] of this folder), and 9 = z. Because doc. 666 was not
+  used to build v7, these are held-out confirmations of Kormos's values 2 = c/b and T = sempre.
+- **v7 loses 25 words here**, from two values: A = ben (v7) breaks campo, impresa, un, stato (A = m in this letter), and bare
+  r = d breaks ho, ha, homo, harà (bare r = h in this letter). So in doc. 666 A is m and bare r is h, as in v6; Kormos
+  notes that on c. 380v bare r and Γ are not kept apart, and the same may hold for A and Δ at 1272 px.
+- Net, with v6 kept for A and r: about +14 words, roughly 1.8 points. The letter stays read in part, under 80% verbatim.
+  The 27 holes are not closed by v7; most are superscripts written one sign off or shapes not settled at 1272 px, and need
+  the blind second transcription listed in Remaining gaps.
+
+Nothing in `key.tsv`, the transcription or the reading was changed. William L. L. Williams V (williamsv), with Claude.
